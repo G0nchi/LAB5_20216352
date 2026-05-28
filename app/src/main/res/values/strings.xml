@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Recordatorios</string>
+    <string name="no_events">No hay eventos programados</string>
+    <string name="add_event">Agregar evento</string>
+    <string name="edit_event">Editar evento</string>
+    <string name="calendar">Calendario</string>
+</resources>
